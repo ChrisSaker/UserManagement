@@ -1,0 +1,83 @@
+@import "tailwindcss";
+@reference "tailwindcss";
+@tailwind utilities;
+
+:root {
+  --color-primary: #3251D0;
+  --color-danger: #EF4444;
+}
+
+.bg-primary {
+  background-color: var(--color-primary);
+}
+
+.bg-danger {
+  background-color: var(--color-danger);
+}
+
+.text-primary {
+  color: var(--color-primary);
+}
+
+.text-danger {
+  color: var(--color-danger);
+}
+
+.btn {
+  @apply px-3 py-1 rounded text-sm font-medium transition-colors duration-200;
+}
+
+.btn-primary {
+  background-color: white;
+  color: #3251D0;
+  padding: 0.5rem 1rem;
+  font-size: large;
+  border-radius: 12px;
+  shadow: 0 4px 6px rgba(50, 81, 208, 0.1);
+}
+
+.btn-primary-card {
+  background-color: #3251D0;
+  color: white;
+  padding: 0.5rem 1.5rem;
+  font-size: small;
+  border-radius: 12px;
+  shadow: 0 4px 6px rgba(50, 81, 208, 0.1);
+}
+
+.btn-primary:hover {
+  background-color: #2640aa; 
+}
+
+.btn-danger {
+  background-color: var(--color-danger);
+  color: white;
+  padding: 0.5rem 1rem;
+  font-size: large;
+  border-radius: 12px;
+  shadow: 0 4px 6px rgba(50, 81, 208, 0.1);
+}
+
+.btn-danger-card {
+  background-color: var(--color-danger);
+  color: white;
+  padding: 0.25rem 1.5rem;
+  font-size: small;
+  border-radius: 12px;
+  shadow: 0 4px 6px rgba(50, 81, 208, 0.1);
+}
+
+.btn-danger:hover {
+  background-color: #dc2626; 
+}
+
+@media (max-width: 640px) {
+  .btn-primary {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.875rem;     
+  }
+  .btn-danger {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.875rem;     
+  }
+}
